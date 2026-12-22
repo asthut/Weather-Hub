@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Weather Hub Widget Slideshow",
+  "version": "0.7.0",
+  "description": "Experimental smooth slideshow of live Weather Hub widgets",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://weatherhub.dtn.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "style.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
