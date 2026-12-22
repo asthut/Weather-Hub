@@ -1,4 +1,4 @@
-# Weather Hub Widget Slideshow v0.7.0
+# Weather Hub Widget Instructions
 
 ## Install
 1. Extract ZIP.
